@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Amazon Sheet Helper</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .terms-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .terms-container h1 {
+            color: var(--text-primary);
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .terms-container h2 {
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .terms-container p {
+            margin-bottom: 1rem;
+        }
+
+        .terms-container ul {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .terms-container li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <span><a href="index.html" style="color: inherit; text-decoration: none;">Amazon Sheet Helper</a></span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="mailto:osamatech786@gmail.com">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="terms-container">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last Updated:</strong> August 2026</p>
+
+        <p>This Privacy Policy explains how Amazon Sheet Helper ("the Extension") collects, uses, and protects your information, in compliance with Chrome Web Store Developer Program Policies.</p>
+
+        <h2>1. Data Collection</h2>
+        <ul>
+            <li><strong>Personal Information:</strong> We do not collect or store personal information. Authentication is handled statelessly via Ed25519 cryptographic tokens.</li>
+            <li><strong>Web History / Browsing Activity:</strong> The extension only reads the current active tab when explicitly activated or on Amazon product pages. It does not track general browsing history.</li>
+            <li><strong>Analytics:</strong> We send anonymized usage telemetry (e.g., "paywall-viewed", "activation-succeeded") to Cloudflare Analytics Engine. This data does not contain identifiable user information and is used strictly for operational monitoring.</li>
+        </ul>
+
+        <h2>2. Permissions Required</h2>
+        <p>The Extension requests the following permissions to function correctly:</p>
+        <ul>
+            <li><code>activeTab</code> / <code>scripting</code>: Required to extract product data from Amazon pages.</li>
+            <li><code>storage</code>: Required to securely persist the cryptographic entitlement token.</li>
+            <li><code>alarms</code>: Required to periodically refresh the entitlement token in the background (every 6 hours) without keeping a persistent background script alive.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <ul>
+            <li><strong>Polar.sh:</strong> Used for checkout and billing. The extension opens a new tab to Polar.sh for payment processing. We do not handle or process payment information directly.</li>
+            <li><strong>Cloudflare Workers:</strong> Used as our backend API to verify payments and issue cryptographic tokens.</li>
+        </ul>
+
+        <h2>4. Data Retention and Security</h2>
+        <p>Since we do not collect personal information or store user data on our servers, there is no sensitive user data to retain. The entitlement token is stored locally on your device in your browser's storage.</p>
+
+        <h2>5. Changes to this Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:osamatech786@gmail.com" style="color: var(--text-accent);">osamatech786@gmail.com</a>.</p>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="logo">Amazon Sheet Helper</div>
+                    <p class="footer-text">© 2026. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:osamatech786@gmail.com">Contact Support</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
